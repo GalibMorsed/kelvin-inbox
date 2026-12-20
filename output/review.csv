@@ -1,0 +1,49 @@
+message_id,received,intent,priority,team,decision,ticket,evidence,related_message,reason,draft
+m01,2026-12-11T08:02:00+05:30,service_followup,high,dispatch,human_review,SR-40112,exact match • scheduled,,Customer reports a missed contact or repeated delay; check live dispatch.,
+m02,2026-12-11T08:15:00+05:30,refund,normal,billing,human_review,,no unambiguous ID,,Order/refund records are absent from this export.,
+m03,2026-12-11T08:31:00+05:30,repeat_complaint,high,escalations,human_review,SR-39877,exact match • closed,,Repeat failure or legal escalation; investigate service history.,
+m04,2026-12-11T08:47:00+05:30,status,normal,service desk,draft_ready,SR-40130,exact match • unassigned,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Namaste,
+Service record ke hisaab se SR-40130 ke liye abhi technician assign nahi hua hai. Visit date record mein nahi hai.
+Yeh update 11 December 2026, 07:00 ke record par based hai.
+Kelvin Support"
+m05,2026-12-11T09:05:00+05:30,status,normal,service desk,draft_ready,SR-40087,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40087 shows a visit scheduled for 12 December 2026, 14:00-17:00 (local time). This is the recorded appointment, not a live confirmation of arrival.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m06,2026-12-11T09:20:00+05:30,vendor_invoice,normal,accounts payable,route_only,,no unambiguous ID,,"Supplier payment issue, not a customer service request.",
+m07,2026-12-11T09:41:00+05:30,service_followup,high,dispatch,human_review,SR-40112,exact match • scheduled,m01,Customer reports a missed contact or repeated delay; check live dispatch. Linked to earlier message; investigate together.,
+m08,2026-12-11T10:02:00+05:30,sensitive_data,high,restricted support,human_review,SR-40141,exact match • awaiting_documents,,Identity or sensitive information; restrict access and do not forward.,
+m09,2026-12-11T10:18:00+05:30,status,normal,service desk,draft_ready,SR-40155,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40155 shows a visit scheduled for 15 December 2026, 10:00-13:00 (local time). This is the recorded appointment, not a live confirmation of arrival.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m10,2026-12-11T10:33:00+05:30,status,normal,service desk,draft_ready,SR-40102,exact match • awaiting_part,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40102 shows that a part is awaited. No visit date is recorded yet.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m11,2026-12-11T10:59:00+05:30,safety,urgent,safety specialist,human_review,,no unambiguous ID,,Possible appliance safety incident; human follow-up now.,
+m12,2026-12-11T11:14:00+05:30,status,normal,service desk,draft_ready,SR-40099,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40099 shows a visit scheduled for 12 December 2026, 10:00-13:00 (local time). This is the recorded appointment, not a live confirmation of arrival.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m13,2026-12-11T11:40:00+05:30,service_change,normal,service desk,human_review,SR-40126,exact match • scheduled,,Requested service change needs authorization and a live write.,
+m14,2026-12-11T12:05:00+05:30,status,normal,service desk,human_review,,no unambiguous ID,,"Missing, malformed or multiple service IDs; confirm the exact reference.",
+m15,2026-12-11T12:22:00+05:30,service_followup,high,dispatch,human_review,SR-40112,exact match • scheduled,m01,Customer reports a missed contact or repeated delay; check live dispatch. Linked to earlier message; investigate together.,
+m16,2026-12-11T12:48:00+05:30,sales,low,business inbox,route_only,,no unambiguous ID,,Unsolicited partnership or commercial message.,
+m17,2026-12-11T13:10:00+05:30,status,normal,service desk,draft_ready,SR-40144,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40144 shows a visit scheduled for 12 December 2026, 14:00-17:00 (local time). This is the recorded appointment, not a live confirmation of arrival.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m18,2026-12-11T13:36:00+05:30,refund,normal,billing,human_review,,no unambiguous ID,,Order/refund records are absent from this export.,
+m19,2026-12-11T14:02:00+05:30,status,normal,service desk,draft_ready,SR-40118,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Hello,
+Our service record for SR-40118 shows a visit scheduled for 13 December 2026, 10:00-13:00 (local time). This is the recorded appointment, not a live confirmation of arrival.
+This update is based on the record from 11 December 2026, 07:00.
+Kelvin Support"
+m20,2026-12-11T14:25:00+05:30,misconduct,high,service supervisor,human_review,SR-40093,exact match • closed,,Alleged misconduct or cash charge; investigate before responding.,
+m21,2026-12-11T15:01:00+05:30,status,normal,service desk,human_review,SR-40160,no exact match,,No exact match in the export; no fuzzy matching or guessed status.,
+m22,2026-12-11T15:30:00+05:30,status,normal,service desk,linked_followup,SR-40099,exact match • scheduled,m12,"Earlier status/follow-up for this ticket in the batch; review together, not a second draft.",
+m23,2026-12-11T16:12:00+05:30,booking,normal,service desk,human_review,,no unambiguous ID,,Booking process and policy are not supplied.,
+m24,2026-12-11T16:40:00+05:30,status,normal,service desk,draft_ready,SR-40133,exact match • scheduled,,"Exact ticket match and supported, fresh snapshot; verify sender ownership and live status before sending.","Namaste,
+Service record ke hisaab se SR-40133 ki visit 14 December 2026, 14:00-17:00 (local time) ke liye scheduled hai. Yeh recorded appointment hai, live arrival confirmation nahi.
+Yeh update 11 December 2026, 07:00 ke record par based hai.
+Kelvin Support"
